@@ -1,0 +1,13 @@
+{
+  "id": 3000000000,
+  "iid": 1,
+  "title": "title",
+  "source_branch": "source_branch",
+  "source_project_id": 3000000000,
+  "target_branch": "target_branch",
+  "target_project_id": 3000000000,
+  "state": "state",
+  "merge_status": "merge_status",
+  "detailed_merge_status": "detailed_merge_status",
+  "url": "url"
+}

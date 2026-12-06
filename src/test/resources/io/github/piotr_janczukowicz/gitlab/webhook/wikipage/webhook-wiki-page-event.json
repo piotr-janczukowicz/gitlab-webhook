@@ -1,0 +1,48 @@
+{
+  "object_kind": "push",
+  "user": {
+    "id": 3000000000,
+    "name": "name",
+    "username": "username",
+    "avatar_url": "avatar_url",
+    "email": "email",
+    "state": "state",
+    "re_requested": true
+  },
+  "project": {
+    "id": 3000000000,
+    "name": "name",
+    "description": "description",
+    "web_url": "web_url",
+    "avatar_url": "avatar_url",
+    "git_ssh_url": "git_ssh_url",
+    "git_http_url": "git_http_url",
+    "namespace": "namespace",
+    "visibility_level": 1,
+    "path_with_namespace": "path_with_namespace",
+    "default_branch": "default_branch",
+    "ci_config_path": "ci_config_path",
+    "homepage": "homepage",
+    "url": "url",
+    "ssh_url": "ssh_url",
+    "http_url": "http_url"
+  },
+  "wiki": {
+    "web_url": "web_url",
+    "git_ssh_url": "git_ssh_url",
+    "git_http_url": "git_http_url",
+    "path_with_namespace": "path_with_namespace",
+    "default_branch": "default_branch"
+  },
+  "object_attributes": {
+    "title": "title",
+    "content": "content",
+    "format": "format",
+    "message": "message",
+    "slug": "slug",
+    "url": "url",
+    "action": "create",
+    "diff_url": "diff_url",
+    "version_id": "version_id"
+  }
+}

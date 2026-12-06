@@ -1,0 +1,9 @@
+{
+  "id": 3000000000,
+  "name": "name",
+  "username": "username",
+  "avatar_url": "avatar_url",
+  "email": "email",
+  "state": "state",
+  "re_requested": true
+}

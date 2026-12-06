@@ -1,0 +1,69 @@
+{
+  "object_kind": "push",
+  "event_name": "push",
+  "before": "before",
+  "after": "after",
+  "ref": "ref",
+  "ref_protected": true,
+  "checkout_sha": "checkout_sha",
+  "message": "message",
+  "user_id": 3000000000,
+  "user_name": "user_name",
+  "user_username": "user_username",
+  "user_email": "user_email",
+  "user_avatar": "user_avatar",
+  "project_id": 3000000000,
+  "project": {
+    "id": 3000000000,
+    "name": "name",
+    "description": "description",
+    "web_url": "web_url",
+    "avatar_url": "avatar_url",
+    "git_ssh_url": "git_ssh_url",
+    "git_http_url": "git_http_url",
+    "namespace": "namespace",
+    "visibility_level": 1,
+    "path_with_namespace": "path_with_namespace",
+    "default_branch": "default_branch",
+    "ci_config_path": "ci_config_path",
+    "homepage": "homepage",
+    "url": "url",
+    "ssh_url": "ssh_url",
+    "http_url": "http_url"
+  },
+  "commits": [
+    {
+      "id": "id",
+      "message": "message",
+      "title": "title",
+      "timestamp": "2026-01-01T00:00:00Z",
+      "url": "url",
+      "author": {
+        "name": "name",
+        "email": "email"
+      },
+      "added": [
+        "added"
+      ],
+      "modified": [
+        "modified"
+      ],
+      "removed": [
+        "removed"
+      ]
+    }
+  ],
+  "total_commits_count": 1,
+  "push_options": {
+    "key": "value"
+  },
+  "repository": {
+    "name": "name",
+    "url": "url",
+    "description": "description",
+    "homepage": "homepage",
+    "git_http_url": "git_http_url",
+    "git_ssh_url": "git_ssh_url",
+    "visibility_level": 1
+  }
+}

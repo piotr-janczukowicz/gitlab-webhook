@@ -1,0 +1,201 @@
+{
+  "object_kind": "push",
+  "event_type": "issue",
+  "user": {
+    "id": 3000000000,
+    "name": "name",
+    "username": "username",
+    "avatar_url": "avatar_url",
+    "email": "email",
+    "state": "state",
+    "re_requested": true
+  },
+  "project_id": 3000000000,
+  "project": {
+    "id": 3000000000,
+    "name": "name",
+    "description": "description",
+    "web_url": "web_url",
+    "avatar_url": "avatar_url",
+    "git_ssh_url": "git_ssh_url",
+    "git_http_url": "git_http_url",
+    "namespace": "namespace",
+    "visibility_level": 1,
+    "path_with_namespace": "path_with_namespace",
+    "default_branch": "default_branch",
+    "ci_config_path": "ci_config_path",
+    "homepage": "homepage",
+    "url": "url",
+    "ssh_url": "ssh_url",
+    "http_url": "http_url"
+  },
+  "object_attributes": {
+    "user_id": 3000000000,
+    "created_at": "2026-01-01T00:00:00Z",
+    "id": 3000000000,
+    "name": "name",
+    "awardable_type": "awardable_type",
+    "awardable_id": 3000000000,
+    "updated_at": "2026-01-01T00:00:00Z",
+    "action": "award",
+    "awarded_on_url": "awarded_on_url"
+  },
+  "note": {
+    "attachment": "attachment",
+    "author_id": 3000000000,
+    "change_position": {
+      "base_sha": "base_sha",
+      "start_sha": "start_sha",
+      "head_sha": "head_sha",
+      "old_path": "old_path",
+      "new_path": "new_path",
+      "position_type": "position_type",
+      "old_line": 1,
+      "new_line": 1,
+      "line_range": {
+        "start": {
+          "line_code": "line_code",
+          "type": "type",
+          "old_line": 1,
+          "new_line": 1
+        },
+        "end": {
+          "line_code": "line_code",
+          "type": "type",
+          "old_line": 1,
+          "new_line": 1
+        }
+      },
+      "width": 2,
+      "height": 2,
+      "x": 2,
+      "y": 2
+    },
+    "commit_id": "commit_id",
+    "created_at": "2026-01-01T00:00:00Z",
+    "discussion_id": "discussion_id",
+    "id": 3000000000,
+    "line_code": "line_code",
+    "note": "note",
+    "noteable_id": 3000000000,
+    "noteable_type": "Commit",
+    "original_position": {
+      "base_sha": "base_sha",
+      "start_sha": "start_sha",
+      "head_sha": "head_sha",
+      "old_path": "old_path",
+      "new_path": "new_path",
+      "position_type": "position_type",
+      "old_line": 1,
+      "new_line": 1,
+      "line_range": {
+        "start": {
+          "line_code": "line_code",
+          "type": "type",
+          "old_line": 1,
+          "new_line": 1
+        },
+        "end": {
+          "line_code": "line_code",
+          "type": "type",
+          "old_line": 1,
+          "new_line": 1
+        }
+      },
+      "width": 2,
+      "height": 2,
+      "x": 2,
+      "y": 2
+    },
+    "position": {
+      "base_sha": "base_sha",
+      "start_sha": "start_sha",
+      "head_sha": "head_sha",
+      "old_path": "old_path",
+      "new_path": "new_path",
+      "position_type": "position_type",
+      "old_line": 1,
+      "new_line": 1,
+      "line_range": {
+        "start": {
+          "line_code": "line_code",
+          "type": "type",
+          "old_line": 1,
+          "new_line": 1
+        },
+        "end": {
+          "line_code": "line_code",
+          "type": "type",
+          "old_line": 1,
+          "new_line": 1
+        }
+      },
+      "width": 2,
+      "height": 2,
+      "x": 2,
+      "y": 2
+    },
+    "project_id": 3000000000,
+    "resolved_at": "2026-01-01T00:00:00Z",
+    "resolved_by_id": 3000000000,
+    "resolved_by_push": true,
+    "st_diff": "st_diff",
+    "system": true,
+    "type": "type",
+    "updated_at": "2026-01-01T00:00:00Z",
+    "updated_by_id": 3000000000,
+    "description": "description",
+    "url": "url"
+  },
+  "issue": {
+    "author_id": 3000000000,
+    "closed_at": "2026-01-01T00:00:00Z",
+    "confidential": true,
+    "created_at": "2026-01-01T00:00:00Z",
+    "description": "description",
+    "discussion_locked": true,
+    "due_date": "2026-01-01",
+    "id": 3000000000,
+    "iid": 1,
+    "last_edited_at": "2026-01-01T00:00:00Z",
+    "last_edited_by_id": 3000000000,
+    "milestone_id": 3000000000,
+    "moved_to_id": 3000000000,
+    "duplicated_to_id": 3000000000,
+    "project_id": 3000000000,
+    "relative_position": 1,
+    "state_id": 3000000000,
+    "time_estimate": 1,
+    "title": "title",
+    "updated_at": "2026-01-01T00:00:00Z",
+    "updated_by_id": 3000000000,
+    "weight": 1,
+    "health_status": "health_status",
+    "url": "url",
+    "total_time_spent": 1,
+    "time_change": 1,
+    "human_total_time_spent": "human_total_time_spent",
+    "human_time_change": "human_time_change",
+    "human_time_estimate": "human_time_estimate",
+    "assignee_ids": [
+      3000000000
+    ],
+    "assignee_id": 3000000000,
+    "labels": [
+      {
+        "id": 3000000000,
+        "title": "title",
+        "color": "color",
+        "project_id": 3000000000,
+        "created_at": "2026-01-01T00:00:00Z",
+        "updated_at": "2026-01-01T00:00:00Z",
+        "template": true,
+        "description": "description",
+        "type": "type",
+        "group_id": 3000000000
+      }
+    ],
+    "state": "state",
+    "severity": "severity"
+  }
+}

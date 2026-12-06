@@ -1,0 +1,7 @@
+{
+  "web_url": "web_url",
+  "git_ssh_url": "git_ssh_url",
+  "git_http_url": "git_http_url",
+  "path_with_namespace": "path_with_namespace",
+  "default_branch": "default_branch"
+}

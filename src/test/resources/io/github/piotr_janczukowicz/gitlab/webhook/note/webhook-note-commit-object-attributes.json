@@ -1,0 +1,27 @@
+{
+  "id": 3000000000,
+  "internal": true,
+  "note": "note",
+  "noteable_type": "Commit",
+  "author_id": 3000000000,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "project_id": 3000000000,
+  "attachment": "attachment",
+  "line_code": "line_code",
+  "commit_id": "commit_id",
+  "noteable_id": 3000000000,
+  "system": true,
+  "st_diff": {
+    "diff": "diff",
+    "new_path": "new_path",
+    "old_path": "old_path",
+    "a_mode": "a_mode",
+    "b_mode": "b_mode",
+    "new_file": true,
+    "renamed_file": true,
+    "deleted_file": true
+  },
+  "action": "create",
+  "url": "url"
+}

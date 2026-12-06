@@ -1,0 +1,204 @@
+{
+  "object_kind": "push",
+  "object_attributes": {
+    "id": 3000000000,
+    "iid": 1,
+    "name": "name",
+    "ref": "ref",
+    "tag": true,
+    "sha": "sha",
+    "before_sha": "before_sha",
+    "source": "source",
+    "status": "status",
+    "detailed_status": "detailed_status",
+    "stages": [
+      "stage"
+    ],
+    "created_at": "2026-01-01T00:00:00Z",
+    "finished_at": "2026-01-01T00:00:00Z",
+    "duration": 1,
+    "queued_duration": 1,
+    "protected_ref": true,
+    "default_branch": true,
+    "variables": [
+      {
+        "key": "key",
+        "value": "value"
+      }
+    ],
+    "url": "url",
+    "root_pipeline_id": 3000000000
+  },
+  "merge_request": {
+    "id": 3000000000,
+    "iid": 1,
+    "title": "title",
+    "source_branch": "source_branch",
+    "source_project_id": 3000000000,
+    "target_branch": "target_branch",
+    "target_project_id": 3000000000,
+    "state": "state",
+    "merge_status": "merge_status",
+    "detailed_merge_status": "detailed_merge_status",
+    "url": "url"
+  },
+  "user": {
+    "id": 3000000000,
+    "name": "name",
+    "username": "username",
+    "avatar_url": "avatar_url",
+    "email": "email",
+    "state": "state",
+    "re_requested": true
+  },
+  "project": {
+    "id": 3000000000,
+    "name": "name",
+    "description": "description",
+    "web_url": "web_url",
+    "avatar_url": "avatar_url",
+    "git_ssh_url": "git_ssh_url",
+    "git_http_url": "git_http_url",
+    "namespace": "namespace",
+    "visibility_level": 1,
+    "path_with_namespace": "path_with_namespace",
+    "default_branch": "default_branch",
+    "ci_config_path": "ci_config_path",
+    "homepage": "homepage",
+    "url": "url",
+    "ssh_url": "ssh_url",
+    "http_url": "http_url"
+  },
+  "commit": {
+    "id": "id",
+    "message": "message",
+    "title": "title",
+    "timestamp": "2026-01-01T00:00:00Z",
+    "url": "url",
+    "author": {
+      "name": "name",
+      "email": "email"
+    },
+    "added": [
+      "added"
+    ],
+    "modified": [
+      "modified"
+    ],
+    "removed": [
+      "removed"
+    ]
+  },
+  "builds": [
+    {
+      "id": 3000000000,
+      "stage": "stage",
+      "name": "name",
+      "status": "status",
+      "created_at": "2026-01-01T00:00:00Z",
+      "started_at": "2026-01-01T00:00:00Z",
+      "finished_at": "2026-01-01T00:00:00Z",
+      "duration": 1.5,
+      "queued_duration": 1.5,
+      "failure_reason": "failure_reason",
+      "exit_code": 1,
+      "when": "when",
+      "manual": true,
+      "allow_failure": true,
+      "user": {
+        "id": 3000000000,
+        "name": "name",
+        "username": "username",
+        "avatar_url": "avatar_url",
+        "email": "email",
+        "state": "state",
+        "re_requested": true
+      },
+      "runner": {
+        "id": 3000000000,
+        "description": "description",
+        "runner_type": "runner_type",
+        "active": true,
+        "is_shared": true,
+        "tags": [
+          "tag"
+        ]
+      },
+      "artifacts_file": {
+        "filename": "filename",
+        "size": 3000000000
+      },
+      "environment": {
+        "name": "name",
+        "action": "start",
+        "deployment_tier": "deployment_tier"
+      }
+    }
+  ],
+  "bridges": [
+    {
+      "id": 3000000000,
+      "stage": "stage",
+      "name": "name",
+      "status": "status",
+      "created_at": "2026-01-01T00:00:00Z",
+      "started_at": "2026-01-01T00:00:00Z",
+      "finished_at": "2026-01-01T00:00:00Z",
+      "duration": 1.5,
+      "queued_duration": 1.5,
+      "failure_reason": "failure_reason",
+      "exit_code": 1,
+      "when": "when",
+      "manual": true,
+      "allow_failure": true,
+      "user": {
+        "id": 3000000000,
+        "name": "name",
+        "username": "username",
+        "avatar_url": "avatar_url",
+        "email": "email",
+        "state": "state",
+        "re_requested": true
+      },
+      "runner": {
+        "id": 3000000000,
+        "description": "description",
+        "runner_type": "runner_type",
+        "active": true,
+        "is_shared": true,
+        "tags": [
+          "tag"
+        ]
+      },
+      "environment": {
+        "name": "name",
+        "action": "start",
+        "deployment_tier": "deployment_tier"
+      },
+      "bridge": true
+    }
+  ],
+  "source_pipeline": {
+    "project": {
+      "id": 3000000000,
+      "name": "name",
+      "description": "description",
+      "web_url": "web_url",
+      "avatar_url": "avatar_url",
+      "git_ssh_url": "git_ssh_url",
+      "git_http_url": "git_http_url",
+      "namespace": "namespace",
+      "visibility_level": 1,
+      "path_with_namespace": "path_with_namespace",
+      "default_branch": "default_branch",
+      "ci_config_path": "ci_config_path",
+      "homepage": "homepage",
+      "url": "url",
+      "ssh_url": "ssh_url",
+      "http_url": "http_url"
+    },
+    "pipeline_id": 3000000000,
+    "job_id": 3000000000,
+    "bridge_id": 3000000000
+  }
+}

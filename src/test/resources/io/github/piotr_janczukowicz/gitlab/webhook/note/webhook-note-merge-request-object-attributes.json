@@ -1,0 +1,18 @@
+{
+  "id": 3000000000,
+  "internal": true,
+  "note": "note",
+  "noteable_type": "Commit",
+  "author_id": 3000000000,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "project_id": 3000000000,
+  "attachment": "attachment",
+  "line_code": "line_code",
+  "commit_id": "commit_id",
+  "noteable_id": 3000000000,
+  "system": true,
+  "st_diff": "st_diff",
+  "action": "create",
+  "url": "url"
+}

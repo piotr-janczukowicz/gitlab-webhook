@@ -1,0 +1,58 @@
+{
+  "id": 3000000000,
+  "title": "title",
+  "assignee_ids": [
+    3000000000
+  ],
+  "assignee_id": 3000000000,
+  "author_id": 3000000000,
+  "project_id": 3000000000,
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "updated_by_id": 3000000000,
+  "last_edited_at": "2026-01-01T00:00:00Z",
+  "last_edited_by_id": 3000000000,
+  "relative_position": 1,
+  "description": "description",
+  "milestone_id": 3000000000,
+  "state_id": 3000000000,
+  "confidential": true,
+  "discussion_locked": true,
+  "due_date": "2026-01-01",
+  "start_date": "2026-01-01",
+  "moved_to_id": 3000000000,
+  "duplicated_to_id": 3000000000,
+  "time_estimate": 1,
+  "total_time_spent": 1,
+  "time_change": 1,
+  "human_total_time_spent": "human_total_time_spent",
+  "human_time_estimate": "human_time_estimate",
+  "human_time_change": "human_time_change",
+  "weight": 1,
+  "health_status": "health_status",
+  "type": "type",
+  "iid": 1,
+  "url": "url",
+  "state": "state",
+  "action": "open",
+  "severity": "severity",
+  "escalation_status": "escalation_status",
+  "escalation_policy": {
+    "id": 3000000000,
+    "name": "name"
+  },
+  "labels": [
+    {
+      "id": 3000000000,
+      "title": "title",
+      "color": "color",
+      "project_id": 3000000000,
+      "created_at": "2026-01-01T00:00:00Z",
+      "updated_at": "2026-01-01T00:00:00Z",
+      "template": true,
+      "description": "description",
+      "type": "type",
+      "group_id": 3000000000
+    }
+  ]
+}

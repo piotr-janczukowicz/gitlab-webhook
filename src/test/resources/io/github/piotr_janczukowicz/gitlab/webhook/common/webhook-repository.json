@@ -1,0 +1,9 @@
+{
+  "name": "name",
+  "url": "url",
+  "description": "description",
+  "homepage": "homepage",
+  "git_http_url": "git_http_url",
+  "git_ssh_url": "git_ssh_url",
+  "visibility_level": 1
+}
