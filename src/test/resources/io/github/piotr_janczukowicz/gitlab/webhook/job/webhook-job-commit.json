@@ -1,0 +1,15 @@
+{
+  "id": 3000000000,
+  "name": "name",
+  "sha": "sha",
+  "message": "message",
+  "author_name": "author_name",
+  "author_email": "author_email",
+  "author_url": "author_url",
+  "status": "status",
+  "duration": 1.5,
+  "started_at": "2026-01-01T00:00:00Z",
+  "finished_at": "2026-01-01T00:00:00Z",
+  "started_at_iso": "2026-01-01T00:00:00Z",
+  "finished_at_iso": "2026-01-01T00:00:00Z"
+}

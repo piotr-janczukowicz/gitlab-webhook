@@ -1,0 +1,18 @@
+{
+  "id": 3000000000,
+  "name": "name",
+  "description": "description",
+  "web_url": "web_url",
+  "avatar_url": "avatar_url",
+  "git_ssh_url": "git_ssh_url",
+  "git_http_url": "git_http_url",
+  "namespace": "namespace",
+  "visibility_level": 1,
+  "path_with_namespace": "path_with_namespace",
+  "default_branch": "default_branch",
+  "ci_config_path": "ci_config_path",
+  "homepage": "homepage",
+  "url": "url",
+  "ssh_url": "ssh_url",
+  "http_url": "http_url"
+}

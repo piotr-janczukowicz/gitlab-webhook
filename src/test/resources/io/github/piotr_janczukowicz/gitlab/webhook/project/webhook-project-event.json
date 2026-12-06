@@ -1,0 +1,17 @@
+{
+  "event_name": "push",
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "name": "name",
+  "path": "path",
+  "path_with_namespace": "path_with_namespace",
+  "project_id": 3000000000,
+  "project_namespace_id": 3000000000,
+  "owners": [
+    {
+      "name": "name",
+      "email": "email"
+    }
+  ],
+  "project_visibility": "project_visibility"
+}

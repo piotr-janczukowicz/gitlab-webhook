@@ -1,0 +1,30 @@
+{
+  "object_kind": "push",
+  "project": {
+    "id": 3000000000,
+    "name": "name",
+    "description": "description",
+    "web_url": "web_url",
+    "avatar_url": "avatar_url",
+    "git_ssh_url": "git_ssh_url",
+    "git_http_url": "git_http_url",
+    "namespace": "namespace",
+    "visibility_level": 1,
+    "path_with_namespace": "path_with_namespace",
+    "default_branch": "default_branch",
+    "ci_config_path": "ci_config_path",
+    "homepage": "homepage",
+    "url": "url",
+    "ssh_url": "ssh_url",
+    "http_url": "http_url"
+  },
+  "object_attributes": {
+    "id": 3000000000,
+    "name": "name",
+    "expires_at": "2026-01-01T00:00:00Z",
+    "created_at": "2026-01-01T00:00:00Z",
+    "revoked": true,
+    "deploy_token_type": "deploy_token_type"
+  },
+  "event_name": "push"
+}

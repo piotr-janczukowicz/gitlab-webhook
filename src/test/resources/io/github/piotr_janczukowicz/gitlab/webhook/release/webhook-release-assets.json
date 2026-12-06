@@ -1,0 +1,17 @@
+{
+  "count": 1,
+  "links": [
+    {
+      "id": 3000000000,
+      "link_type": "link_type",
+      "name": "name",
+      "url": "url"
+    }
+  ],
+  "sources": [
+    {
+      "format": "format",
+      "url": "url"
+    }
+  ]
+}

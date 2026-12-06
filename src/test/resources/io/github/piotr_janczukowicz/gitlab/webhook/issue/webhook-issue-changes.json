@@ -1,0 +1,40 @@
+{
+  "updated_by_id": {
+    "previous": 1,
+    "current": 1
+  },
+  "updated_at": {
+    "previous": "2026-01-01T00:00:00Z",
+    "current": "2026-01-01T00:00:00Z"
+  },
+  "labels": {
+    "previous": [
+      {
+        "id": 3000000000,
+        "title": "title",
+        "color": "color",
+        "project_id": 3000000000,
+        "created_at": "2026-01-01T00:00:00Z",
+        "updated_at": "2026-01-01T00:00:00Z",
+        "template": true,
+        "description": "description",
+        "type": "type",
+        "group_id": 3000000000
+      }
+    ],
+    "current": [
+      {
+        "id": 3000000000,
+        "title": "title",
+        "color": "color",
+        "project_id": 3000000000,
+        "created_at": "2026-01-01T00:00:00Z",
+        "updated_at": "2026-01-01T00:00:00Z",
+        "template": true,
+        "description": "description",
+        "type": "type",
+        "group_id": 3000000000
+      }
+    ]
+  }
+}

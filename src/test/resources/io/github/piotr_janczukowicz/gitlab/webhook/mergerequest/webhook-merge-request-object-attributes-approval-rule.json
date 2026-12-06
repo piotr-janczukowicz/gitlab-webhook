@@ -1,0 +1,28 @@
+{
+  "id": 3000000000,
+  "approvals_required": 1,
+  "name": "name",
+  "rule_type": "rule_type",
+  "report_type": "report_type",
+  "merge_request_id": 3000000000,
+  "section": "section",
+  "modified_from_project_rule": true,
+  "orchestration_policy_idx": 1,
+  "vulnerabilities_allowed": 1,
+  "scanners": [
+    "scanner"
+  ],
+  "severity_levels": [
+    "severity_level"
+  ],
+  "vulnerability_states": [
+    "vulnerability_state"
+  ],
+  "security_orchestration_policy_configuration_id": 3000000000,
+  "scan_result_policy_id": 3000000000,
+  "applicable_post_merge": true,
+  "project_id": 3000000000,
+  "approval_policy_rule_id": 3000000000,
+  "updated_at": "2026-01-01T00:00:00Z",
+  "created_at": "2026-01-01T00:00:00Z"
+}

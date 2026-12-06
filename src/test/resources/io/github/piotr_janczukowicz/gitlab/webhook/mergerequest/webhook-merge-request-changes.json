@@ -1,0 +1,14 @@
+{
+  "merge_status": {
+    "previous": "previous",
+    "current": "current"
+  },
+  "updated_at": {
+    "previous": "2026-01-01T00:00:00Z",
+    "current": "2026-01-01T00:00:00Z"
+  },
+  "prepared_at": {
+    "previous": "2026-01-01T00:00:00Z",
+    "current": "2026-01-01T00:00:00Z"
+  }
+}

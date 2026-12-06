@@ -1,0 +1,11 @@
+{
+  "title": "title",
+  "content": "content",
+  "format": "format",
+  "message": "message",
+  "slug": "slug",
+  "url": "url",
+  "action": "create",
+  "diff_url": "diff_url",
+  "version_id": "version_id"
+}

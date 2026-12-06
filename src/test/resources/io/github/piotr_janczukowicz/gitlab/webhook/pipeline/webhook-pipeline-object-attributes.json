@@ -1,0 +1,29 @@
+{
+  "id": 3000000000,
+  "iid": 1,
+  "name": "name",
+  "ref": "ref",
+  "tag": true,
+  "sha": "sha",
+  "before_sha": "before_sha",
+  "source": "source",
+  "status": "status",
+  "detailed_status": "detailed_status",
+  "stages": [
+    "stage"
+  ],
+  "created_at": "2026-01-01T00:00:00Z",
+  "finished_at": "2026-01-01T00:00:00Z",
+  "duration": 1,
+  "queued_duration": 1,
+  "protected_ref": true,
+  "default_branch": true,
+  "variables": [
+    {
+      "key": "key",
+      "value": "value"
+    }
+  ],
+  "url": "url",
+  "root_pipeline_id": 3000000000
+}

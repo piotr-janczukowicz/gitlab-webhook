@@ -1,0 +1,28 @@
+{
+  "base_sha": "base_sha",
+  "start_sha": "start_sha",
+  "head_sha": "head_sha",
+  "old_path": "old_path",
+  "new_path": "new_path",
+  "position_type": "position_type",
+  "old_line": 1,
+  "new_line": 1,
+  "line_range": {
+    "start": {
+      "line_code": "line_code",
+      "type": "type",
+      "old_line": 1,
+      "new_line": 1
+    },
+    "end": {
+      "line_code": "line_code",
+      "type": "type",
+      "old_line": 1,
+      "new_line": 1
+    }
+  },
+  "width": 2,
+  "height": 2,
+  "x": "text",
+  "y": 2
+}

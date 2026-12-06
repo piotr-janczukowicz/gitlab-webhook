@@ -1,0 +1,13 @@
+{
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "event_name": "push",
+  "name": "name",
+  "path": "path",
+  "full_path": "full_path",
+  "group_id": 3000000000,
+  "parent_group_id": 3000000000,
+  "parent_name": "parent_name",
+  "parent_path": "parent_path",
+  "parent_full_path": "parent_full_path"
+}
