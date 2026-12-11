@@ -1,12 +1,16 @@
 package io.github.piotr_janczukowicz.gitlab.webhook;
 
 import static org.assertj.core.api.Assertions.assertThat;
+import static org.assertj.core.api.Assertions.catchThrowable;
 
 import io.github.piotr_janczukowicz.gitlab.webhook.push.GitLabWebhookPushEvent;
 import io.github.piotr_janczukowicz.testsupport.UnitTest;
 import io.github.piotr_janczukowicz.testsupport.webhook.AbstractWebhookReceiverTest;
 import io.github.piotr_janczukowicz.testsupport.webhook.WebhookDeliveryView;
 import io.github.piotr_janczukowicz.webhook.internal.WebhookDecoding;
+import java.io.ByteArrayInputStream;
+import java.io.IOException;
+import java.io.InputStream;
 import java.nio.charset.StandardCharsets;
 import java.time.Instant;
 import java.util.HashMap;
@@ -176,5 +180,37 @@ class GitLabWebhookReceiverTest extends AbstractWebhookReceiverTest<GitLabWebhoo
         final GitLabWebhookEvent event = migrating.receive(headers::get, BODY);
 
         assertThat(event).isInstanceOf(GitLabWebhookPushEvent.class);
+    }
+
+    @Test
+    void receive_shouldDecodeTheBody_whenItIsReadFromAStream() throws IOException {
+        final GitLabWebhookReceiver receiver = receiver(List.of(verifier()));
+        final Map<String, String> headers = signed(body());
+        final GitLabWebhookEvent expected = receiver.receive(headers::get, body());
+
+        final GitLabWebhookEvent event = receiver.receive(headers::get, new ByteArrayInputStream(body()));
+
+        assertThat(event).isEqualTo(expected);
+    }
+
+    @Test
+    void receiveDelivery_shouldKeepTheDeliveryId_whenTheBodyIsReadFromAStream() throws IOException {
+        final GitLabWebhookReceiver receiver = receiver(List.of(verifier()));
+        final Map<String, String> headers = signed(body());
+
+        final GitLabWebhookDelivery delivery = receiver.receiveDelivery(headers::get, new ByteArrayInputStream(body()));
+
+        assertThat(delivery.deliveryId()).isEqualTo(deliveryId());
+    }
+
+    @Test
+    void receive_shouldRefuseTheBody_whenTheStreamIsLargerThanTheLimit() {
+        final GitLabWebhookReceiver receiver = receiver(List.of(verifier()));
+        final Map<String, String> headers = signed(body());
+        final InputStream body = new ByteArrayInputStream(new byte[WebhookDecoding.MAX_BODY_BYTES + 1]);
+
+        final Throwable thrown = catchThrowable(() -> receiver.receive(headers::get, body));
+
+        assertThat(thrown).isInstanceOf(GitLabWebhookDecodeException.class).hasMessageContaining("larger than");
     }
 }

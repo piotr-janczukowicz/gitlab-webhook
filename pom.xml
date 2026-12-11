@@ -18,7 +18,7 @@
   <url>https://github.com/piotr-janczukowicz/gitlab-webhook</url>
 
   <properties>
-    <common-core.version>10</common-core.version>
+    <common-core.version>11</common-core.version>
     <junit.parallel.enabled>true</junit.parallel.enabled>
   </properties>
 

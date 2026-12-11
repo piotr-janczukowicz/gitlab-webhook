@@ -22,7 +22,7 @@ class GitLabWebhookDecodeExceptionTest {
     }
 
     @Test
-    void constructor_shouldCutTheEventNameToOneHundredCharacters_whenItIsLonger() {
+    void constructor_shouldCutTheEventNameToOneHundredCharactersAndMarkIt_whenItIsLonger() {
         final String name = "e".repeat(101);
 
         final GitLabWebhookDecodeException exception =
@@ -30,7 +30,8 @@ class GitLabWebhookDecodeExceptionTest {
 
         assertSoftly(softly -> {
             softly.assertThat(exception.getMessage())
-                    .isEqualTo("Cannot decode webhook event '" + "e".repeat(100) + "': the body is empty");
+                    .isEqualTo(
+                            "Cannot decode webhook event '" + "e".repeat(100) + "... [truncated]': the body is empty");
             softly.assertThat(exception.eventName()).isEqualTo(name);
         });
     }
