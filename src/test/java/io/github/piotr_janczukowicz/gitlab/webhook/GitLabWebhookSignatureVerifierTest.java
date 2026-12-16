@@ -4,7 +4,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.catchThrowable;
 
 import io.github.piotr_janczukowicz.testsupport.UnitTest;
-import io.github.piotr_janczukowicz.testsupport.webhook.AbstractWebhookVerifierTest;
+import io.github.piotr_janczukowicz.webhook.testsupport.AbstractWebhookVerifierTest;
 import java.nio.charset.StandardCharsets;
 import java.time.Clock;
 import java.time.Instant;
