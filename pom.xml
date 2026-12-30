@@ -5,12 +5,12 @@
   <parent>
     <groupId>io.github.piotr-janczukowicz</groupId>
     <artifactId>common-parent</artifactId>
-    <version>20</version>
+    <version>21</version>
     <relativePath/>
   </parent>
 
   <artifactId>gitlab-webhook</artifactId>
-  <version>19.7.2-SNAPSHOT</version>
+  <version>19.8.0-SNAPSHOT</version>
   <packaging>jar</packaging>
 
   <name>gitlab-webhook</name>
@@ -18,15 +18,15 @@
   <url>https://github.com/piotr-janczukowicz/gitlab-webhook</url>
 
   <properties>
-    <common-core.version>11</common-core.version>
+    <common-modules.version>12</common-modules.version>
     <junit.parallel.enabled>true</junit.parallel.enabled>
   </properties>
 
   <dependencies>
     <dependency>
       <groupId>io.github.piotr-janczukowicz</groupId>
-      <artifactId>common-core</artifactId>
-      <version>${common-core.version}</version>
+      <artifactId>common-webhook</artifactId>
+      <version>${common-modules.version}</version>
       <scope>compile</scope>
     </dependency>
     <dependency>
@@ -41,8 +41,22 @@
     </dependency>
     <dependency>
       <groupId>io.github.piotr-janczukowicz</groupId>
-      <artifactId>common-core</artifactId>
-      <version>${common-core.version}</version>
+      <artifactId>common-util</artifactId>
+      <version>${common-modules.version}</version>
+      <type>test-jar</type>
+      <scope>test</scope>
+    </dependency>
+    <dependency>
+      <groupId>io.github.piotr-janczukowicz</groupId>
+      <artifactId>common-json</artifactId>
+      <version>${common-modules.version}</version>
+      <type>test-jar</type>
+      <scope>test</scope>
+    </dependency>
+    <dependency>
+      <groupId>io.github.piotr-janczukowicz</groupId>
+      <artifactId>common-webhook</artifactId>
+      <version>${common-modules.version}</version>
       <type>test-jar</type>
       <scope>test</scope>
     </dependency>

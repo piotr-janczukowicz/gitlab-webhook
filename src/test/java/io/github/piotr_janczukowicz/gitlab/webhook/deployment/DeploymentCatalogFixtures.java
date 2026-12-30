@@ -60,6 +60,7 @@ final class DeploymentCatalogFixtures {
                 .userUrl("user_url")
                 .commitUrl("commit_url")
                 .commitTitle("commit_title")
+                .ref("ref")
                 .approver(webhookDeploymentApprover())
                 .approval(webhookDeploymentApproval())
                 .build();

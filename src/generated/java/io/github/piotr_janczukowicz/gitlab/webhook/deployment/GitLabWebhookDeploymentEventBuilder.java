@@ -25,6 +25,7 @@ public final class GitLabWebhookDeploymentEventBuilder {
     private String userUrl;
     private String commitUrl;
     private String commitTitle;
+    private String ref;
     private GitLabWebhookDeploymentApprover approver;
     private GitLabWebhookDeploymentApproval approval;
 
@@ -52,6 +53,7 @@ public final class GitLabWebhookDeploymentEventBuilder {
                 .userUrl(from.userUrl())
                 .commitUrl(from.commitUrl())
                 .commitTitle(from.commitTitle())
+                .ref(from.ref())
                 .approver(from.approver())
                 .approval(from.approval());
     }
@@ -136,6 +138,11 @@ public final class GitLabWebhookDeploymentEventBuilder {
         return this;
     }
 
+    public GitLabWebhookDeploymentEventBuilder ref(final String ref) {
+        this.ref = ref;
+        return this;
+    }
+
     public GitLabWebhookDeploymentEventBuilder approver(final GitLabWebhookDeploymentApprover approver) {
         this.approver = approver;
         return this;
@@ -147,6 +154,6 @@ public final class GitLabWebhookDeploymentEventBuilder {
     }
 
     public GitLabWebhookDeploymentEvent build() {
-        return new GitLabWebhookDeploymentEvent(objectKind, status, statusChangedAt, deploymentId, deployableId, deployableUrl, environment, environmentTier, environmentSlug, environmentExternalUrl, project, shortSha, user, userUrl, commitUrl, commitTitle, approver, approval);
+        return new GitLabWebhookDeploymentEvent(objectKind, status, statusChangedAt, deploymentId, deployableId, deployableUrl, environment, environmentTier, environmentSlug, environmentExternalUrl, project, shortSha, user, userUrl, commitUrl, commitTitle, ref, approver, approval);
     }
 }

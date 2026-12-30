@@ -5,9 +5,9 @@ import static org.assertj.core.api.Assertions.catchThrowable;
 
 import io.github.piotr_janczukowicz.gitlab.webhook.push.GitLabWebhookPushEvent;
 import io.github.piotr_janczukowicz.testsupport.UnitTest;
-import io.github.piotr_janczukowicz.testsupport.webhook.AbstractWebhookReceiverTest;
-import io.github.piotr_janczukowicz.testsupport.webhook.WebhookDeliveryView;
 import io.github.piotr_janczukowicz.webhook.internal.WebhookDecoding;
+import io.github.piotr_janczukowicz.webhook.testsupport.AbstractWebhookReceiverTest;
+import io.github.piotr_janczukowicz.webhook.testsupport.WebhookDeliveryView;
 import java.io.ByteArrayInputStream;
 import java.io.IOException;
 import java.io.InputStream;

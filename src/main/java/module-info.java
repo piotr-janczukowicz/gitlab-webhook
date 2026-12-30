@@ -1,5 +1,5 @@
 module io.github.piotr_janczukowicz.gitlabwebhook {
-    requires common.core;
+    requires common.webhook;
     requires transitive tools.jackson.databind;
     requires org.slf4j;
     requires org.jspecify;
@@ -32,63 +32,63 @@ module io.github.piotr_janczukowicz.gitlabwebhook {
 
     opens io.github.piotr_janczukowicz.gitlab.webhook.common to
             tools.jackson.databind,
-            common.core;
+            common.util;
     opens io.github.piotr_janczukowicz.gitlab.webhook.deployment to
             tools.jackson.databind,
-            common.core;
+            common.util;
     opens io.github.piotr_janczukowicz.gitlab.webhook.emoji to
             tools.jackson.databind,
-            common.core;
+            common.util;
     opens io.github.piotr_janczukowicz.gitlab.webhook.featureflag to
             tools.jackson.databind,
-            common.core;
+            common.util;
     opens io.github.piotr_janczukowicz.gitlab.webhook.issue to
             tools.jackson.databind,
-            common.core;
+            common.util;
     opens io.github.piotr_janczukowicz.gitlab.webhook.job to
             tools.jackson.databind,
-            common.core;
+            common.util;
     opens io.github.piotr_janczukowicz.gitlab.webhook.member to
             tools.jackson.databind,
-            common.core;
+            common.util;
     opens io.github.piotr_janczukowicz.gitlab.webhook.mergerequest to
             tools.jackson.databind,
-            common.core;
+            common.util;
     opens io.github.piotr_janczukowicz.gitlab.webhook.milestone to
             tools.jackson.databind,
-            common.core;
+            common.util;
     opens io.github.piotr_janczukowicz.gitlab.webhook.note to
             tools.jackson.databind,
-            common.core;
+            common.util;
     opens io.github.piotr_janczukowicz.gitlab.webhook.pipeline to
             tools.jackson.databind,
-            common.core;
+            common.util;
     opens io.github.piotr_janczukowicz.gitlab.webhook.project to
             tools.jackson.databind,
-            common.core;
+            common.util;
     opens io.github.piotr_janczukowicz.gitlab.webhook.push to
             tools.jackson.databind,
-            common.core;
+            common.util;
     opens io.github.piotr_janczukowicz.gitlab.webhook.release to
             tools.jackson.databind,
-            common.core;
+            common.util;
     opens io.github.piotr_janczukowicz.gitlab.webhook.resourceaccesstoken to
             tools.jackson.databind,
-            common.core;
+            common.util;
     opens io.github.piotr_janczukowicz.gitlab.webhook.resourcedeploytoken to
             tools.jackson.databind,
-            common.core;
+            common.util;
     opens io.github.piotr_janczukowicz.gitlab.webhook.subgroup to
             tools.jackson.databind,
-            common.core;
+            common.util;
     opens io.github.piotr_janczukowicz.gitlab.webhook.tagpush to
             tools.jackson.databind,
-            common.core;
+            common.util;
     opens io.github.piotr_janczukowicz.gitlab.webhook.vulnerability to
             tools.jackson.databind,
-            common.core;
+            common.util;
     opens io.github.piotr_janczukowicz.gitlab.webhook.wikipage to
             tools.jackson.databind,
-            common.core;
+            common.util;
 // generated:exports end
 }

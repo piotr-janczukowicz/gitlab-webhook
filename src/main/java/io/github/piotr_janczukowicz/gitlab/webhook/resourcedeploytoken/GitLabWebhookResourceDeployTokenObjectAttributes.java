@@ -8,6 +8,7 @@ import org.jspecify.annotations.Nullable;
 public record GitLabWebhookResourceDeployTokenObjectAttributes(
         @Nullable Long id,
         @Nullable String name,
+        @Nullable String username,
         @Nullable Instant expiresAt,
         @Nullable Instant createdAt,
         @Nullable Boolean revoked,

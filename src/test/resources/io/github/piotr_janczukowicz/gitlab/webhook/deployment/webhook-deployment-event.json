@@ -40,6 +40,7 @@
   "user_url": "user_url",
   "commit_url": "commit_url",
   "commit_title": "commit_title",
+  "ref": "ref",
   "approver": {
     "id": 3000000000,
     "name": "name",

@@ -4,8 +4,8 @@ import static org.assertj.core.api.Assertions.assertThat;
 
 import com.sun.net.httpserver.HttpServer;
 import io.github.piotr_janczukowicz.testsupport.UnitTest;
-import io.github.piotr_janczukowicz.testsupport.webhook.AbstractWebhookServerExampleTest;
 import io.github.piotr_janczukowicz.util.FileUtils;
+import io.github.piotr_janczukowicz.webhook.testsupport.AbstractWebhookServerExampleTest;
 import java.io.IOException;
 import java.nio.charset.StandardCharsets;
 import java.time.Instant;

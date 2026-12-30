@@ -17,6 +17,7 @@ final class ResourceDeployTokenCatalogFixtures {
                 .project(CommonCatalogFixtures.webhookProject())
                 .objectAttributes(webhookResourceDeployTokenObjectAttributes())
                 .eventName(GitLabWebhookEventName.PUSH)
+                .interval("interval")
                 .build();
     }
 
@@ -24,6 +25,7 @@ final class ResourceDeployTokenCatalogFixtures {
         return GitLabWebhookResourceDeployTokenObjectAttributesBuilder.builder()
                 .id(3_000_000_000L)
                 .name("name")
+                .username("username")
                 .expiresAt(Instant.parse("2026-01-01T00:00:00Z"))
                 .createdAt(Instant.parse("2026-01-01T00:00:00Z"))
                 .revoked(true)
