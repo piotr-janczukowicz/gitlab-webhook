@@ -12,6 +12,7 @@ public final class GitLabWebhookResourceDeployTokenEventBuilder {
     private GitLabWebhookProject project;
     private GitLabWebhookResourceDeployTokenObjectAttributes objectAttributes;
     private GitLabWebhookEventName eventName;
+    private String interval;
 
     private GitLabWebhookResourceDeployTokenEventBuilder() {}
 
@@ -24,7 +25,8 @@ public final class GitLabWebhookResourceDeployTokenEventBuilder {
                 .objectKind(from.objectKind())
                 .project(from.project())
                 .objectAttributes(from.objectAttributes())
-                .eventName(from.eventName());
+                .eventName(from.eventName())
+                .interval(from.interval());
     }
 
     public GitLabWebhookResourceDeployTokenEventBuilder objectKind(final GitLabWebhookObjectKind objectKind) {
@@ -47,7 +49,12 @@ public final class GitLabWebhookResourceDeployTokenEventBuilder {
         return this;
     }
 
+    public GitLabWebhookResourceDeployTokenEventBuilder interval(final String interval) {
+        this.interval = interval;
+        return this;
+    }
+
     public GitLabWebhookResourceDeployTokenEvent build() {
-        return new GitLabWebhookResourceDeployTokenEvent(objectKind, project, objectAttributes, eventName);
+        return new GitLabWebhookResourceDeployTokenEvent(objectKind, project, objectAttributes, eventName, interval);
     }
 }

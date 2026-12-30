@@ -8,6 +8,7 @@ public final class GitLabWebhookResourceDeployTokenObjectAttributesBuilder {
 
     private Long id;
     private String name;
+    private String username;
     private Instant expiresAt;
     private Instant createdAt;
     private Boolean revoked;
@@ -23,6 +24,7 @@ public final class GitLabWebhookResourceDeployTokenObjectAttributesBuilder {
         return new GitLabWebhookResourceDeployTokenObjectAttributesBuilder()
                 .id(from.id())
                 .name(from.name())
+                .username(from.username())
                 .expiresAt(from.expiresAt())
                 .createdAt(from.createdAt())
                 .revoked(from.revoked())
@@ -36,6 +38,11 @@ public final class GitLabWebhookResourceDeployTokenObjectAttributesBuilder {
 
     public GitLabWebhookResourceDeployTokenObjectAttributesBuilder name(final String name) {
         this.name = name;
+        return this;
+    }
+
+    public GitLabWebhookResourceDeployTokenObjectAttributesBuilder username(final String username) {
+        this.username = username;
         return this;
     }
 
@@ -60,6 +67,6 @@ public final class GitLabWebhookResourceDeployTokenObjectAttributesBuilder {
     }
 
     public GitLabWebhookResourceDeployTokenObjectAttributes build() {
-        return new GitLabWebhookResourceDeployTokenObjectAttributes(id, name, expiresAt, createdAt, revoked, deployTokenType);
+        return new GitLabWebhookResourceDeployTokenObjectAttributes(id, name, username, expiresAt, createdAt, revoked, deployTokenType);
     }
 }

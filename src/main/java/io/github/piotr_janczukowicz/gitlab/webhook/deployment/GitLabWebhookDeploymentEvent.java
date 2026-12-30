@@ -26,6 +26,7 @@ public record GitLabWebhookDeploymentEvent(
         @Nullable String userUrl,
         @Nullable String commitUrl,
         @Nullable String commitTitle,
+        @Nullable String ref,
         @Nullable GitLabWebhookDeploymentApprover approver,
         @Nullable GitLabWebhookDeploymentApproval approval)
         implements GitLabWebhookEvent {}

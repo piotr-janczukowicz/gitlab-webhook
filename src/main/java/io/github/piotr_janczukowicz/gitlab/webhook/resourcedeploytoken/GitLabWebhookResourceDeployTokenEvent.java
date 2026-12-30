@@ -12,5 +12,6 @@ public record GitLabWebhookResourceDeployTokenEvent(
         @Nullable GitLabWebhookObjectKind objectKind,
         @Nullable GitLabWebhookProject project,
         @Nullable GitLabWebhookResourceDeployTokenObjectAttributes objectAttributes,
-        @Nullable GitLabWebhookEventName eventName)
+        @Nullable GitLabWebhookEventName eventName,
+        @Nullable String interval)
         implements GitLabWebhookEvent {}
